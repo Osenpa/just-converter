@@ -4,7 +4,7 @@
 
 Just Converter is a free file converter for Windows 10 and 11. It converts photos, videos, audio and documents on your own PC, so there is nothing to upload to a website first.
 
-[Get Just Converter from Microsoft Store](https://apps.microsoft.com/detail/9NN6K3N03T6K?cid=github-justconverter) | [Product page](https://osenpa.com/just-converter) | [Guides](https://osenpa.com/guides)
+[Get Just Converter from the Microsoft Store](https://apps.microsoft.com/detail/9NN6K3N03T6K?cid=github-justconverter) | [Product page](https://osenpa.com/just-converter) | [Guides](https://osenpa.com/guides)
 
 ![A HEIC photo in Just Converter with JPG selected as the output format](images/heic-to-jpg.png)
 
@@ -42,7 +42,7 @@ The outputs depend on the file you add. The [product page](https://osenpa.com/ju
 
 The free app converts up to 5 compatible files in one batch, and you don't need an account. Audio and video files have no size limit.
 
-Pro is an optional one-time purchase in Microsoft Store. It raises the batch to 1,000 files and adds custom quality, watched folders, command-line runs and the old Office formats DOC, XLS and PPT. You can try each Pro feature once before you decide.
+Pro is an optional one-time purchase in the Microsoft Store. It raises the batch to 1,000 files and adds custom quality, watched folders, command-line runs and the old Office formats DOC, XLS and PPT. You can try each Pro feature once before you decide.
 
 ## Questions
 
@@ -80,6 +80,6 @@ Write to support@osenpa.com, or [open an issue](https://github.com/Osenpa/just-c
 
 Changes in each version are in the [release notes](https://osenpa.com/releases).
 
-Just Converter is closed-source. This repository holds its product page, and the app itself is in Microsoft Store.
+Just Converter is closed-source. This repository holds its product page, and the app itself is in the Microsoft Store.
 
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
