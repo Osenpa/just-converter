@@ -82,4 +82,4 @@ Changes in each version are in the [release notes](https://osenpa.com/releases).
 
 Just Converter is closed-source. This repository holds its product page, and the app itself is in Microsoft Store.
 
-Publisher: [Osenpa](https://osenpa.com), an independent Windows developer in Turkey. All rights reserved.
+Publisher: [Osenpa](https://osenpa.com). All rights reserved.
