@@ -6,9 +6,7 @@ Just Converter is a free file converter for Windows 10 and 11. It converts photo
 
 [Get Just Converter from Microsoft Store](https://apps.microsoft.com/detail/9NN6K3N03T6K?cid=github-justconverter) | [Product page](https://osenpa.com/just-converter) | [Guides](https://osenpa.com/guides)
 
-![Three PNG photos in Just Converter with JPG selected as the output format](images/photos-to-jpg.png)
-
-This repository is the product page of a free, closed-source app. It holds text and screenshots. The app itself is in Microsoft Store.
+![A HEIC photo in Just Converter with JPG selected as the output format](images/heic-to-jpg.png)
 
 ## What you can convert
 
@@ -22,22 +20,23 @@ Drop a file into the window and Just Converter lists the formats it can become. 
 
 | Type | Reads | Writes |
 |---|---|---|
-| Images | HEIC, WebP, PNG, JPG, SVG, PSD, AVIF, camera RAW and more | JPG, PNG, PDF, WebP, GIF, BMP, TIFF, ICO, AVIF |
+| Images | HEIC, WebP, PNG, JPG, SVG, PSD, AVIF, TIFF and more | JPG, PNG, PDF, WebP, GIF, BMP, TIFF, ICO, AVIF |
+| Camera RAW | RAW photos from cameras | JPG and other image formats |
 | Audio | MP3, M4A, WAV, FLAC, OGG, OPUS, WMA, AAC and more | MP3, M4A, WAV, FLAC, OGG, OPUS, WMA, AAC, AIFF, M4R |
 | Video | MP4, MOV, AVI, MKV, WMV, WebM and more | MP4, MOV, AVI, MKV, WMV, WebM, M4V, GIF, or audio only |
-| Documents | DOCX, XLSX, PPTX, ODT, EPUB, HTML, Markdown, PDF and more | PDF, DOCX, ODT, EPUB, HTML, TXT, RTF, Markdown, XLSX, ODS, CSV, JPG, PNG |
+| Documents | DOCX, XLSX, PPTX, ODT, EPUB, HTML, Markdown and more | PDF, DOCX, ODT, EPUB, HTML, TXT, RTF, Markdown, XLSX, ODS, CSV, JPG, PNG |
+| PDF | PDF | DOCX, TXT, JPG, PNG, WebP |
 | Subtitles | SRT, VTT, ASS | SRT, VTT, ASS |
 
-The outputs depend on the file you add. The [product page](https://osenpa.com/just-converter) has the complete format list.
+The outputs depend on the file you add. The [product page](https://osenpa.com/just-converter) lists the file extensions for each type.
 
-<p>
-<img src="images/mp4-to-mp3.png" width="49%" alt="An MP4 video in Just Converter with MP3 selected">
-<img src="images/word-to-pdf.png" width="49%" alt="A Word document in Just Converter with PDF selected">
-</p>
-<p>
-<img src="images/pdf-to-word.png" width="49%" alt="A PDF in Just Converter with DOCX selected">
-<img src="images/paste-a-screenshot.png" width="49%" alt="A screenshot pasted into Just Converter with JPG selected">
-</p>
+### Save the sound of a video as MP3
+
+![An MP4 video in Just Converter with MP3 selected under Audio only](images/mp4-to-mp3.png)
+
+### Turn a Word document into a PDF
+
+![A Word document in Just Converter with PDF selected](images/word-to-pdf.png)
 
 ## Free and Pro
 
@@ -71,10 +70,16 @@ No. Just Converter works with files you already have.
 
 Windows 10 version 2004 or later, or Windows 11, on an x64 PC. There is no Mac version and no version for Windows on ARM. The interface is available in 16 languages.
 
+## Reviews
+
+Just Converter was reviewed by [Softpedia](https://www.softpedia.com/get/Others/Just-Converter.shtml). PC Astuces has an [article in French](https://www.pcastuces.com/convertir-ses-fichiers-en-local-avec-just-converter-windows.htm).
+
 ## Help and bug reports
 
 Write to support@osenpa.com, or [open an issue](https://github.com/Osenpa/just-converter/issues) here. Please include your app version, the format you started from and the format you chose. Issues are public, so leave private files and names out of them.
 
 Changes in each version are in the [release notes](https://osenpa.com/releases).
+
+Just Converter is closed-source. This repository holds its product page, and the app itself is in Microsoft Store.
 
 Publisher: [Osenpa](https://osenpa.com), an independent Windows developer in Turkey. All rights reserved.
