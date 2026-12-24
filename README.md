@@ -12,7 +12,7 @@ This repository is the product page of a free, closed-source app. It holds text 
 
 ## What you can convert
 
-Drop a file into the window and Just Converter shows the formats that file can become. These are the jobs people ask about most:
+Drop a file into the window and Just Converter lists the formats it can become. Some common jobs:
 
 - HEIC photos from an iPhone to JPG
 - PNG or WebP to JPG, and JPG to PDF
