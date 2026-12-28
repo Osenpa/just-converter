@@ -2,7 +2,7 @@
 
 # Just Converter
 
-Just Converter is a free file converter for Windows 10 and 11. It converts photos, videos, audio and documents on your own PC, so there is nothing to upload to a website first.
+Just Converter by Osenpa is a free file converter for Windows 10 and 11. It converts photos, videos, audio and documents on your own PC, so there is nothing to upload to a website first.
 
 [Get Just Converter from the Microsoft Store](https://apps.microsoft.com/detail/9NN6K3N03T6K?cid=github-justconverter) | [Product page](https://osenpa.com/just-converter) | [Guides](https://osenpa.com/guides)
 
