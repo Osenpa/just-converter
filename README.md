@@ -82,4 +82,6 @@ Changes in each version are in the [release notes](https://osenpa.com/releases).
 
 Just Converter is closed-source. This repository holds its product page, and the app itself is in the Microsoft Store.
 
+Also by Osenpa: [Make Smaller](https://github.com/Osenpa/make-smaller) keeps the format and saves a smaller copy. [Osenpa PDF Tools](https://github.com/Osenpa/osenpa-pdf-tools) merges and arranges PDFs. [All 11 apps](https://github.com/Osenpa)
+
 Publisher: [Osenpa](https://osenpa.com). All rights reserved.
